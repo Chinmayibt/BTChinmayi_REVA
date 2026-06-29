@@ -1,0 +1,2 @@
+System_Name,Type,Hosted,Version,Data_Classification,Last_Updated,Owner_Dept,Integration_Points,System,L1_Access,L2_Access,L3_Access,MFA_Required,Audit_Log_Enabled
+HR Portal,Web App,On-Premise,3.2.1,Confidential,Jan 2024,HR,HR<->Finance,HR Portal,Read,Read/Write,Full,No,Yes

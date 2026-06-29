@@ -1,0 +1,15 @@
+Field,PII,Reason
+Employee_ID,Yes,Unique employee identifier
+Full_Name,Yes,Direct personal identifier
+Date_of_Birth,Yes,Personal information
+Email,Yes,Personal contact information
+Phone,Yes,Personal contact information
+Department,No,Organizational information
+Role,No,Job information
+Location,No,Work location
+Join_Date,No,Employment information
+Experience_Years,No,Professional information
+Salary_INR,Yes,Financial information
+Employment_Status,No,Employment information
+Access_Level,No,System access information
+Manager_ID,No,Organizational reporting information

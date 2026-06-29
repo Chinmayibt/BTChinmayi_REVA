@@ -1,0 +1,9 @@
+,Issue,Column,Count,Action Taken
+0,Duplicate Email Addresses,email,4,Replaced duplicate email addresses with 'None'.
+1,Inconsistent Phone Number Format,phone,5,Standardized phone numbers to the '+91-XXXXXXXXXX' format.
+2,Missing Values,phone,3,Filled missing values with 'Not Available'
+3,Inconsistent Date Format,"date_of_birth, join_date",8,Converted dates to DD-MM-YYYY format
+4,Negative Values,experience_years,2,Converted negative experience values to positive using the absolute value.
+5,Missing Values,manager_id,9,Assigned department manager to employees; retained 'No Manager' for department heads
+6,Missing Values,location,3,Filled missing values with 'Not Available'
+7,Missing Values,access_level,3,Filled missing values with 'Not Available'

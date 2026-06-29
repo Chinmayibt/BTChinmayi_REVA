@@ -1,0 +1,75 @@
+employee_id,full_name,date_of_birth,email,phone,department,role,location,join_date,experience_years,salary_inr,employment_status,access_level,manager_id
+ABB-IN-1001,Divya Kumar,18-02-1988,divya.kumar95@in.abb.com,+91-7440213415,Enterprise Architecture,Integration Lead,Chennai,03-07-2017,9.0,1254785.0,Active,L2,No Manager
+ABB-IN-1002,Ananya Sharma,21-03-1990,ananya.sharma65@in.abb.com,+91-9585650756,Enterprise Architecture,EA Analyst,Bangalore,14-06-2017,7.0,413912.0,Active,L2,ABB-IN-1001
+ABB-IN-1003,Ganesh Pillai,23-02-1985,ganesh.pillai98@in.abb.com,+91-7685731524,Enterprise Architecture,EA Intern,Pune,13-02-2018,4.4,235392.0,Active,L3,ABB-IN-1001
+ABB-IN-1004,Karthik Reddy,18-09-1992,karthik.reddy78@in.abb.com,+91-8136108454,Enterprise Architecture,EA Intern,Bangalore,10-01-2019,8.9,185695.0,Active,L3,ABB-IN-1001
+ABB-IN-1005,Anjali Gupta,10-02-1993,Not Avilable,+91-7825873196,Enterprise Architecture,Integration Lead,Delhi,08-12-2021,1.3,1269398.0,Active,L3,ABB-IN-1001
+ABB-IN-1006,Anjali Pillai,04-03-1995,anjali.pillai82@in.abb.com,+91-8566942273,Enterprise Architecture,EA Analyst,Hyderabad,12-02-2018,4.8,485277.0,Active,L3,ABB-IN-1001
+ABB-IN-1007,Vikram Shetty,29-06-1990,vikram.shetty21@in.abb.com,+91-8985392498,Enterprise Architecture,Solution Architect,Pune,06-03-2023,3.6,1497887.0,On Leave,L2,ABB-IN-1001
+ABB-IN-1008,Nikhil Murthy,20-09-1985,nikhil.murthy41@in.abb.com,+91-8722989659,Enterprise Architecture,Integration Lead,Bangalore,27-07-2017,1.3,1040373.0,On Leave,L2,ABB-IN-1001
+ABB-IN-1009,Siddharth Mehta,03-06-1999,siddharth.mehta59@in.abb.com,+91-7613628803,Enterprise Architecture,EA Intern,Hyderabad,02-12-2024,2.1,214718.0,Active,L2,ABB-IN-1001
+ABB-IN-1010,Amit Kapoor,13-02-1993,amit.kapoor29@in.abb.com,Not Available,Enterprise Architecture,EA Intern,Pune,24-06-2019,6.2,246784.0,Active,L1,ABB-IN-1001
+ABB-IN-1011,Meera Naidu,18-05-1998,meera.naidu9@in.abb.com,+91-8652563013,Enterprise Architecture,Solution Architect,Delhi,26-09-2019,7.4,1500156.0,Active,L3,ABB-IN-1001
+ABB-IN-1012,Rekha Kumar,16-01-1997,rekha.kumar97@in.abb.com,+91-8146005448,Enterprise Architecture,EA Analyst,Delhi,03-12-2024,1.8,578349.0,Active,L3,ABB-IN-1001
+ABB-IN-1013,Aarav Kapoor,03-01-1989,aarav.kapoor65@in.abb.com,+91-7457031004,Enterprise Architecture,Integration Lead,Pune,18-07-2023,7.7,1356402.0,Active,L2,ABB-IN-1001
+ABB-IN-1014,Sanjay Mehta,16-08-1988,sanjay.mehta70@in.abb.com,+91-9277851678,Enterprise Architecture,Solution Architect,Mumbai,21-07-2023,7.4,1100599.0,Active,L1,ABB-IN-1001
+ABB-IN-1015,Riya Rao,22-09-1997,riya.rao11@in.abb.com,+91-7367878761,Enterprise Architecture,Solution Architect,Bangalore,13-09-2017,9.9,1609597.0,Active,L2,ABB-IN-1001
+ABB-IN-1016,Rohan Murthy,12-12-1990,rohan.murthy68@in.abb.com,+91-9605301030,Data Analytics,Analytics Intern,Pune,07-11-2016,11.6,235461.0,On Leave,L2,No Manager
+ABB-IN-1017,Nandini Patel,16-02-1995,nandini.patel16@in.abb.com,+91-8064746525,Data Analytics,Data Engineer,Hyderabad,20-10-2020,1.2,717806.0,Active,L2,ABB-IN-1016
+ABB-IN-1018,Nikhil Malhotra,16-11-2000,nikhil.malhotra81@in.abb.com,+91-7252860896,Data Analytics,BI Developer,Bangalore,18-10-2015,1.3,720031.0,Active,L3,ABB-IN-1016
+ABB-IN-1019,Vikram Das,21-11-1995,vikram.das28@in.abb.com,+91-9315992115,Data Analytics,BI Developer,Mumbai,07-03-2022,8.8,669369.0,On Leave,L2,ABB-IN-1016
+ABB-IN-1020,Vinod Pillai,12-02-1987,vinod.pillai13@in.abb.com,+91-9830309370,Data Analytics,Analytics Intern,Hyderabad,18-02-2017,4.6,236498.0,Active,Not Available,ABB-IN-1016
+ABB-IN-1021,Karthik Sharma,15-06-1987,karthik.sharma32@in.abb.com,+91-7822873088,Data Analytics,Analytics Intern,Delhi,21-10-2018,6.7,204931.0,Active,L2,ABB-IN-1016
+ABB-IN-1022,Swathi Bhat,06-05-1997,swathi.bhat13@in.abb.com,+91-7217275224,Data Analytics,BI Developer,Bangalore,21-12-2019,12.0,941911.0,Active,L1,ABB-IN-1016
+ABB-IN-1023,Deepa Iyer,18-10-1989,deepa.iyer52@in.abb.com,+91-7251837136,Data Analytics,Analytics Intern,Hyderabad,25-05-2020,4.9,201579.0,Active,L3,ABB-IN-1016
+ABB-IN-1024,Tanya Rao,19-06-1997,tanya.rao85@in.abb.com,+91-9090237817,Data Analytics,Analytics Intern,Delhi,12-03-2023,2.7,200289.0,Active,L1,ABB-IN-1016
+ABB-IN-1025,Bhavana Kapoor,14-04-1986,bhavana.kapoor7@in.abb.com,+91-9509023674,Data Analytics,Data Analyst,Delhi,08-07-2018,6.3,649974.0,On Leave,L2,ABB-IN-1016
+ABB-IN-1026,Sneha Das,07-05-1998,sneha.das9@in.abb.com,+91-9900015820,Data Analytics,Data Analyst,Not Available,08-10-2015,5.1,523314.0,On Leave,L2,ABB-IN-1016
+ABB-IN-1027,Bhavana Shetty,28-05-1994,bhavana.shetty85@in.abb.com,+91-9506853388,InfoSec,Security Analyst,Pune,02-12-2015,6.5,696341.0,On Leave,L2,No Manager
+ABB-IN-1028,Siddharth Pillai,25-01-2000,siddharth.pillai83@in.abb.com,+91-8288477634,InfoSec,Compliance Officer,Hyderabad,20-06-2016,4.1,1039717.0,Active,L1,ABB-IN-1027
+ABB-IN-1029,Aarav Bhat,13-10-1989,aarav.bhat65@in.abb.com,+91-8139027119,InfoSec,Security Analyst,Bangalore,11-01-2021,11.2,469445.0,On Leave,Not Available,ABB-IN-1027
+ABB-IN-1030,Riya Rao,09-03-1997,riya.rao91@in.abb.com,+91-8299301222,InfoSec,IAM Specialist,Not Available,08-05-2024,11.8,1020695.0,Active,L2,ABB-IN-1027
+ABB-IN-1031,Aarav Murthy,06-01-1988,aarav.murthy34@in.abb.com,+91-7495762348,InfoSec,Compliance Officer,Delhi,29-02-2016,9.0,856117.0,Active,L3,ABB-IN-1027
+ABB-IN-1032,Sanjay Mehta,24-03-1999,sanjay.mehta34@in.abb.com,+91-9170715377,InfoSec,Compliance Officer,Chennai,16-09-2022,3.4,1056131.0,On Leave,L1,ABB-IN-1027
+ABB-IN-1033,Anjali Naidu,30-01-1985,anjali.naidu43@in.abb.com,+91-7561866144,InfoSec,InfoSec Intern,Mumbai,30-06-2015,2.4,214335.0,Active,L3,ABB-IN-1027
+ABB-IN-1034,Rekha Kumar,01-07-2000,rekha.kumar20@in.abb.com,+91-9343292475,InfoSec,Security Analyst,Not Available,26-11-2024,10.1,418889.0,Active,L2,ABB-IN-1027
+ABB-IN-1035,Ananya Singh,23-11-1985,ananya.singh46@in.abb.com,+91-7902271852,InfoSec,Security Analyst,Mumbai,02-02-2019,1.5,530825.0,Active,Not Available,ABB-IN-1027
+ABB-IN-1036,Ganesh Shetty,24-08-1988,ganesh.shetty23@in.abb.com,+91-8770791023,InfoSec,IAM Specialist,Chennai,11-09-2024,2.6,712995.0,On Leave,L3,ABB-IN-1027
+ABB-IN-1037,Deepa Joshi,31-07-1993,deepa.joshi5@in.abb.com,Not Available,InfoSec,IAM Specialist,Delhi,18-03-2016,2.8,816619.0,On Leave,L3,ABB-IN-1027
+ABB-IN-1038,Nikhil Pillai,09-12-1993,nikhil.pillai43@in.abb.com,+91-8196591018,IT Operations,IT Support,Delhi,02-03-2017,11.6,318198.0,Active,L2,ABB-IN-1041
+ABB-IN-1039,Shreya Murthy,10-11-1990,shreya.murthy23@in.abb.com,+91-9493613917,IT Operations,Network Engineer,Bangalore,17-04-2016,0.9,739180.0,Active,L3,ABB-IN-1041
+ABB-IN-1040,Siddharth Chatterjee,07-04-1989,siddharth.chatterjee33@in.abb.com,+91-7190638698,IT Operations,IT Support,Hyderabad,19-06-2021,5.5,485803.0,Active,L2,ABB-IN-1041
+ABB-IN-1041,Arjun Krishnan,28-05-1992,arjun.krishnan80@in.abb.com,+91-8348257414,IT Operations,Ops Lead,Bangalore,13-06-2022,10.3,1247806.0,Active,L3,No Manager
+ABB-IN-1042,Arun Rao,21-08-2000,arun.rao38@in.abb.com,+91-9381183483,IT Operations,Ops Lead,Mumbai,07-07-2019,2.7,85000.0,Active,L3,ABB-IN-1041
+ABB-IN-1043,Lakshmi Shetty,04-01-1985,lakshmi.shetty39@in.abb.com,+91-8232285036,IT Operations,Network Engineer,Hyderabad,22-02-2021,5.4,710196.0,Active,L3,ABB-IN-1041
+ABB-IN-1044,Tanya Bhat,19-06-1996,tanya.bhat61@in.abb.com,+91-7728818981,IT Operations,Ops Lead,Delhi,25-05-2017,1.5,1245427.0,Active,L2,ABB-IN-1041
+ABB-IN-1045,Kavya Reddy,15-01-1990,kavya.reddy26@in.abb.com,+91-7632880459,IT Operations,Systems Admin,Delhi,25-06-2018,1.0,356402.0,Resigned,L2,ABB-IN-1041
+ABB-IN-1046,Vikram Bhat,12-05-1989,vikram.bhat92@in.abb.com,+91-9990818727,IT Operations,Ops Lead,Delhi,15-06-2021,6.2,1101315.0,Active,L1,ABB-IN-1041
+ABB-IN-1047,Karthik Chatterjee,10-08-2000,karthik.chatterjee67@in.abb.com,+91-8995226582,IT Operations,Systems Admin,Chennai,07-01-2024,6.9,363164.0,On Leave,L1,ABB-IN-1041
+ABB-IN-1048,Tanya Singh,15-07-1997,tanya.singh77@in.abb.com,+91-8362784338,IT Operations,Ops Lead,Delhi,15-12-2020,9.2,1398094.0,Active,L2,ABB-IN-1041
+ABB-IN-1049,Ananya Gupta,25-08-1995,ananya.gupta58@in.abb.com,+91-8113219231,IT Operations,Ops Lead,Chennai,05-05-2023,3.3,1294147.0,Active,L2,ABB-IN-1041
+ABB-IN-1050,Deepa Joshi,30-05-1991,deepa.joshi31@in.abb.com,+91-8167007513,HR,HR Intern,Bangalore,01-01-2023,4.2,224020.0,Active,L2,ABB-IN-1060
+ABB-IN-1051,Meera Pillai,04-11-2000,meera.pillai28@in.abb.com,+91-7275860817,HR,HR Intern,Delhi,17-09-2016,5.2,234377.0,Active,L3,ABB-IN-1060
+ABB-IN-1052,Sneha Mehta,06-02-1998,sneha.mehta90@in.abb.com,+91-7083889094,HR,HR Intern,Hyderabad,20-08-2023,1.5,229857.0,On Leave,L3,ABB-IN-1060
+ABB-IN-1053,Manoj Chatterjee,14-02-1991,manoj.chatterjee56@in.abb.com,+91-9085816511,HR,HR Executive,Hyderabad,17-06-2017,5.0,407608.0,Active,L3,ABB-IN-1060
+ABB-IN-1054,Suresh Bhat,09-08-1985,suresh.bhat51@in.abb.com,+91-9542160120,HR,HR Executive,Pune,27-12-2020,8.1,547951.0,Active,L3,ABB-IN-1060
+ABB-IN-1055,Rohan Bhat,03-07-1993,rohan.bhat42@in.abb.com,+91-7909074012,HR,HR Executive,Bangalore,01-12-2017,4.3,519196.0,Active,L3,ABB-IN-1060
+ABB-IN-1056,Swathi Chatterjee,08-06-1985,swathi.chatterjee96@in.abb.com,+91-9316787198,HR,Talent Acquisition,Bangalore,10-04-2020,12.0,427307.0,Active,L1,ABB-IN-1060
+ABB-IN-1057,Rahul Kumar,16-06-1985,rahul.kumar80@in.abb.com,+91-7654477195,HR,HR Executive,Chennai,30-05-2024,2.0,462533.0,Active,L2,ABB-IN-1060
+ABB-IN-1058,Pooja Bhat,04-08-1998,pooja.bhat78@in.abb.com,+91-7491914923,HR,Talent Acquisition,Mumbai,18-11-2016,11.6,485860.0,Active,L1,ABB-IN-1060
+ABB-IN-1059,Nandini Malhotra,13-06-1989,nandini.malhotra10@in.abb.com,Not Available,HR,HR Intern,Hyderabad,07-01-2023,1.7,211830.0,Active,L2,ABB-IN-1060
+ABB-IN-1060,Divya Malhotra,11-08-1994,divya.malhotra85@in.abb.com,+91-8591589823,HR,HR Manager,Mumbai,22-12-2020,6.3,953204.5,Active,L3,No Manager
+ABB-IN-1061,Pallavi Nair,25-04-1995,Not Avilable,+91-7657091982,HR,HR Intern,Mumbai,16-02-2022,2.5,953204.5,Active,L3,ABB-IN-1060
+ABB-IN-1062,Usha Gupta,25-05-2001,usha.gupta76@in.abb.com,+91-8152750071,HR,HR Intern,Hyderabad,20-11-2019,10.3,222245.0,Active,L1,ABB-IN-1060
+ABB-IN-1063,Prasad Pillai,27-12-1999,prasad.pillai49@in.abb.com,+91-8444812497,Finance,Finance Lead,Pune,04-11-2021,6.2,915047.0,Active,L3,No Manager
+ABB-IN-1064,Pooja Krishnan,16-05-1998,pooja.krishnan90@in.abb.com,+91-8186564497,Finance,Budget Manager,Mumbai,19-02-2018,0.6,1782789.0,On Leave,L1,ABB-IN-1063
+ABB-IN-1065,Deepa Kapoor,23-05-1990,deepa.kapoor89@in.abb.com,+91-9044804330,Finance,Finance Lead,Hyderabad,24-03-2021,8.7,1238639.0,Active,L1,ABB-IN-1063
+ABB-IN-1066,Anjali Rao,17-06-1990,anjali.rao40@in.abb.com,+91-9851686578,Finance,Accountant,Hyderabad,04-10-2022,5.9,643472.0,Active,L3,ABB-IN-1063
+ABB-IN-1067,Rekha Verma,29-01-1991,rekha.verma40@in.abb.com,+91-8079770569,Finance,Budget Manager,Delhi,02-02-2020,1.9,1441736.0,Active,L1,ABB-IN-1063
+ABB-IN-1068,Dinesh Banerjee,26-07-2001,dinesh.banerjee62@in.abb.com,+91-8187556862,Finance,Accountant,Chennai,05-06-2017,7.4,725060.0,Resigned,L2,ABB-IN-1063
+ABB-IN-1069,Rajesh Pillai,26-04-1985,rajesh.pillai91@in.abb.com,+91-9294092753,Finance,Budget Manager,Chennai,23-05-2018,3.7,1332731.0,Resigned,L2,ABB-IN-1063
+ABB-IN-1070,Rajesh Banerjee,19-11-2001,rajesh.banerjee63@in.abb.com,+91-7440610570,Finance,Accountant,Delhi,27-09-2024,7.1,456430.0,Active,L3,ABB-IN-1063
+ABB-IN-1071,Kavya Iyer,19-09-1995,kavya.iyer15@in.abb.com,+91-7280647907,Finance,Finance Analyst,Mumbai,30-08-2024,6.2,610086.0,Active,L1,ABB-IN-1063
+ABB-IN-1072,Meera Singh,29-08-1987,meera.singh72@in.abb.com,+91-8787453807,Finance,Budget Manager,Bangalore,13-10-2017,9.4,1436650.0,Active,L3,ABB-IN-1063
+ABB-IN-1073,Nandini Malhotra,06-12-1998,nandini.malhotra8@in.abb.com,+91-9618344818,Finance,Finance Lead,Mumbai,18-05-2021,1.6,1288019.0,Active,L2,ABB-IN-1063
+ABB-IN-1074,Amit Murthy,24-11-1988,amit.murthy71@in.abb.com,+91-7322401182,Finance,Finance Analyst,Chennai,09-09-2017,0.5,482068.0,Active,L2,ABB-IN-1063

@@ -1,0 +1,7 @@
+Field,Plain Text Storage Allowed,Recommended Protection,Risk Level
+Employee_ID,No,Restrict access using Role-Based Access Control (RBAC) and avoid exposing identifiers in public reports.,Medium
+Full_Name,No,Restrict access using RBAC and data masking where appropriate,Medium
+Date_of_Birth,No,Encrypt at rest and restrict access,High
+Email,No,Encrypt and mask when displayed,Medium
+Phone,No,Encrypt and restrict access,Medium
+Salary_INR,No,Encrypt and restrict access,High

@@ -1,0 +1,6 @@
+Assessment,Count
+Total Systems Reviewed,8
+Legacy Systems (<2022),2
+On-Premise Highly Confidential Systems,0
+Systems with Audit Logs Disabled,3
+Systems without MFA,4

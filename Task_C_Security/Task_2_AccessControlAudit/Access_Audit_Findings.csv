@@ -1,0 +1,4 @@
+Risk Level,Description,Affected Count
+High,Interns or junior roles assigned L3 (Administrator) access,7
+Medium,Active employees with missing Access Level,0
+High,Confidential systems where MFA is not enabled,1

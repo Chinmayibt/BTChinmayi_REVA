@@ -1,0 +1,5 @@
+System,L1_Access,L2_Access,L3_Access,MFA_Required,Audit_Log_Enabled
+HR Portal,Read,Read/Write,Full,No,Yes
+IT Ticketing,Read,Read/Write,Full,No,No
+EA Tools,No Access,Read,Full,No,No
+Email,Yes,Yes,Yes,No,No

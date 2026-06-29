@@ -1,0 +1,8 @@
+employee_id,full_name,date_of_birth,email,phone,department,role,location,join_date,experience_years,salary_inr,employment_status,access_level,manager_id
+ABB-IN-1003,Ganesh Pillai,23-02-1985,ganesh.pillai98@in.abb.com,+91-7685731524,Enterprise Architecture,EA Intern,Pune,13-02-2018,4.4,235392.0,Active,L3,ABB-IN-1001
+ABB-IN-1004,Karthik Reddy,18-09-1992,karthik.reddy78@in.abb.com,+91-8136108454,Enterprise Architecture,EA Intern,Bangalore,10-01-2019,8.9,185695.0,Active,L3,ABB-IN-1001
+ABB-IN-1023,Deepa Iyer,18-10-1989,deepa.iyer52@in.abb.com,+91-7251837136,Data Analytics,Analytics Intern,Hyderabad,25-05-2020,4.9,201579.0,Active,L3,ABB-IN-1016
+ABB-IN-1033,Anjali Naidu,30-01-1985,anjali.naidu43@in.abb.com,+91-7561866144,InfoSec,InfoSec Intern,Mumbai,30-06-2015,2.4,214335.0,Active,L3,ABB-IN-1027
+ABB-IN-1051,Meera Pillai,04-11-2000,meera.pillai28@in.abb.com,+91-7275860817,HR,HR Intern,Delhi,17-09-2016,5.2,234377.0,Active,L3,ABB-IN-1060
+ABB-IN-1052,Sneha Mehta,06-02-1998,sneha.mehta90@in.abb.com,+91-7083889094,HR,HR Intern,Hyderabad,20-08-2023,1.5,229857.0,On Leave,L3,ABB-IN-1060
+ABB-IN-1061,Pallavi Nair,25-04-1995,Not Avilable,+91-7657091982,HR,HR Intern,Mumbai,16-02-2022,2.5,953204.5,Active,L3,ABB-IN-1060
